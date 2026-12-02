@@ -1917,7 +1917,7 @@ The following resources were useful throughout the project and are also valuable
 
 ## Project Links
 
-**GitHub Repository:** [https://github.com/Jahmeeu-Cloud/Capstone-2-Project-Platform-Engineering/new/main?readme=1]
+**GitHub Repository:** [(https://github.com/Jahmeeu-Cloud/Capstone-2-Project-Platform-Engineering/blob/main/README.md)]
 
 **Project Portfolio:** [https://dev.to/jamiu_cloud/building-an-end-to-end-cloud-native-microservice-observability-platform-my-platform-engineering-54p7]
 
