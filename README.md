@@ -370,8 +370,6 @@ A successful request returned HTTP 200, and the payment service returned a simul
 
 This provided an early validation of the application before introducing Kubernetes.
 
-**[SCREENSHOT 4: Insert a terminal screenshot showing `docker compose ps` with the three application services healthy.]**
-
 Useful commands:
 
 ```bash
