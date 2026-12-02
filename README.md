@@ -1,4 +1,4 @@
-## Building an End-to-End Cloud-Native Microservice Observability Platform: My Platform Engineering Capstone 2
+## My Platform Engineering Capstone 2 Project: Building an End-to-End Cloud-Native Microservice Observability Platform  
 
 ## Introduction
 
@@ -767,7 +767,11 @@ The p99 is useful because it helps identify slower requests that may not be obvi
 During validation, the query returned values for the application services.
 
 
-![Image description](https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/lj2q2dax1h2fxzploh7s.png)
+
+
+![Image description](https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/2wskjyb1k7jie12dgs23.png)
+
+
 
 
 
