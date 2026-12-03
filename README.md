@@ -91,10 +91,11 @@ I therefore divided the project into several objectives.
 - Integrate GitOps deployment management.
 - Maintain operational runbooks.
 
+
 The goal was to bring these capabilities together into one working platform.
 
 
-![Image description](https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/iv83yd42iuf2znyfykw6.png)
+![Image description](https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/qas903b3wx9eb1jei3a7.png)
 
 
 **[Project directory or overall project architecture.]**
